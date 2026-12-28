@@ -12,7 +12,7 @@ Building fundamentals the hard way — hands-on before certifications, depth bef
  
 - Completed **OverTheWire Bandit levels 0–34** — full writeups documenting my thought process, failed attempts, methodologies, and lessons learned in `ctf-writeups`.
 - Built a **home lab** — VM setup, network topology, and hands-on security experiments documented in `homelab-notes`.
-- Built a **log analysis project** — [which logs, what it detects, which language or tool].
+- Built a **log analysis project** — (currently) artificial data and in *python*.
 - Started building personal notes on cybersecurity concepts, including networking, Linux, cryptography, and other core topics in `cybersecurity-notes`.
 - Created a `learning` repository for notes on general topics beyond cybersecurity.
 - Started `cybersecurity-labs` — a collection of hands-on projects, Python programs, networking experiments, and blue-team security exercises.
