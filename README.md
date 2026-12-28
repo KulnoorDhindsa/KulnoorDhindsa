@@ -12,7 +12,7 @@ Building fundamentals the hard way — hands-on before certifications, depth bef
  
 - Completed **OverTheWire Bandit levels 0–34** — full writeups documenting my thought process, failed attempts, methodologies, and lessons learned in `ctf-writeups`.
 - Built a **home lab** — VM setup, network topology, and hands-on security experiments documented in `homelab-notes`.
-- Built a **log analysis project** — [repository](https://github.com/KulnoorDhindsa/cybersecurity-labs/tree/main/log-analyzer).
+- Built a **log analysis project** — [which logs, what it detects, which language or tool].
 - Started building personal notes on cybersecurity concepts, including networking, Linux, cryptography, and other core topics in `cybersecurity-notes`.
 - Created a `learning` repository for notes on general topics beyond cybersecurity.
 - Started `cybersecurity-labs` — a collection of hands-on projects, Python programs, networking experiments, and blue-team security exercises.
@@ -21,23 +21,18 @@ Building fundamentals the hard way — hands-on before certifications, depth bef
  
 ## What I'm Currently Doing
  
-- **OverTheWire Natas (levels 0–33)** — nearing completion; documenting my thought process, failed attempts, and correct methodologies in `ctf-writeups`.
 - **OWASP Juice Shop** — practising web application security and documenting findings, impact, and fixes in `juice-shop-writeups`.
-- **Networking fundamentals** — currently studying the **network layer**, building on foundational networking concepts.
-- **Python**, **C++**— writing small programs and practising regularly to develop stronger programming fundamentals.
-- **Web development** — learning HTML, CSS, Java, and other relevant technologies to better understand web applications and web security.
-- Reading **Computer Networking: A Top-Down Approach** by Kurose & Ross to strengthen networking fundamentals.
-- Reading **Understanding Cryptography** and **Black Hat Python** to deepen my understanding of cryptography and Python for security.
-- Exploring **CVEs** and learning how vulnerabilities work, to eventually analyse and understand them hands-on.
-- Building practical projects to apply concepts and document what I learn.
+- **Python / C++** — writing programs and practising regularly to strengthen programming fundamentals.
+- **Networking** — studying the **network layer** with *Computer Networking: A Top-Down Approach* by Kurose & Ross.
  
 ---
  
 ## What's Next
  
 - Finish **OverTheWire Natas** and document the complete learning journey.
+- Start the **TryHackMe Pre Security** learning path to strengthen foundational knowledge.
 - Continue studying networking, including the remaining layers and their security implications.
-- Build more Python and C++ based security tools and practical projects.
+- Build more Python-based security tools and practical projects.
 - Expand my home lab and experiment with different security concepts.
 - Explore vulnerability research and begin analysing selected CVEs in authorised environments.
 - Continue developing a strong foundation in Linux, networking, programming, and cybersecurity.
